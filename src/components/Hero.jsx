@@ -12,15 +12,17 @@ const Hero = () => {
               Welcome to my Portfolio
             </span>
             <h1 className="text-4xl py-2 md:text-7xl font-extrabold text-white font-nunito">
-              Hi! I'm Pavan
+              Hi! I'm Rani 
             </h1>
             <TypeAnimation
               sequence={[
                 "Full Stack Web Developer",
                 1000, 
-                "Video Editor",
+                "Software Engineer",
                 1000,
-                "Blog Writer",
+                "AI/ML Engineer",
+                1000,
+                "Artist",
                 1000,
               ]}
               wrapper="span"

@@ -8,7 +8,7 @@ const Navbar = () => {
   const location = useLocation();
   const [drawerOpen, setDrawerOpen] = useState(false);
 
-  const resume_link = "https://drive.google.com/file/d/1PV7rddCvsxlmDB6yg2J7R-Q0HMLC1YbY/view?usp=sharing";
+  const resume_link = "https://drive.google.com/file/d/1tHeZL0bNu6a-WgulXkc_cjQoU9cizqsd/view?usp=drive_link";
 
   // Navigation tabs data
   const navTabs = [
@@ -33,7 +33,7 @@ const Navbar = () => {
     >
       {/* Logo */}
       <NavLink to="/" className="cursor-pointer text-4xl font-semibold">
-        Pk
+        Rani Aishwarya
       </NavLink>
 
       {/* Desktop Nav Links */}
@@ -99,15 +99,15 @@ const Navbar = () => {
       {/* Social Media Icons */}
       <div className="hidden md:flex flex-row gap-4">
         <div className="flex flex-row gap-5 p-2 items-center">
-          <a href="https://github.com/PAVAN28GIT">
+          <a href="https://github.com/RaniAishwarya">
             <FaGithub size={30} />
           </a>
-          <a href="https://www.linkedin.com/in/pavan-kumar-k-/">
+          <a href="https://www.linkedin.com/in/rani-aishwarya/">
             <FaLinkedin size={30} />
           </a>
-          <a href="https://pavan-blog.hashnode.dev/">
+          {/* <a href="https://pavan-blog.hashnode.dev/">
             <FaBloggerB size={30} />
-          </a>
+          </a> */}
         </div>
 
         {location.pathname === "/" && (
@@ -167,15 +167,13 @@ const Navbar = () => {
                 </li>
               ))}
               <div className="flex flex-row gap-5 p-2 items-center hover:text-white">
-                <a href="https://github.com/PAVAN28GIT">
+                <a href="https://github.com/RaniAishwarya">
                   <FaGithub size={30} />
                 </a>
-                <a href="https://www.linkedin.com/in/pavan-kumar-k-/">
+                <a href="https://www.linkedin.com/in/rani-aishwarya/">
                   <FaLinkedin size={30} />
                 </a>
-                <a href="https://pavan-blog.hashnode.dev/">
-                  <FaBloggerB size={30} />
-                </a>
+               
               </div>
             </ul>
           </div>
